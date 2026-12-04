@@ -7,7 +7,6 @@ import { contact, pickTestimonials, type Testimonial } from "@/lib/site-data"
 
 const tilts = ["-rotate-[0.6deg]", "rotate-[0.5deg]", "rotate-[0.4deg]", "-rotate-[0.5deg]"]
 
-// Ordered so both desktop columns end at about the same height. The first story is the featured card.
 const order = [
   "Cassandra A.",
   "Liz Maccie",
@@ -20,7 +19,6 @@ const order = [
   "Nicholas Phillips",
   "Molly Wootton",
 ]
-// Index of the card that ends the first column
 const lastInFirstColumn = 4
 
 function StoryParagraph({ text, excerpt }: { text: string; excerpt: string }) {

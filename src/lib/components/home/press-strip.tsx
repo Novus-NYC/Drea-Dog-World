@@ -30,7 +30,6 @@ const separator = (
   </span>
 )
 
-// Drawn twice for a seamless loop. Both copies are hidden from screen readers; the sentence below reads the list once.
 function Track() {
   return (
     <div aria-hidden="true" className="press-set flex items-center gap-[34px] pr-[34px]">

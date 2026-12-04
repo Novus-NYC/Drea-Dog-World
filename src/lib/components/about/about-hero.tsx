@@ -19,7 +19,6 @@ const smallPhotos = [
   {
     src: "/images/photos/sidewalk-pit-bull-closeup.jpg",
     alt: "Andrea on a tree-lined Brooklyn sidewalk with a pit bull at her feet",
-    // Portrait so her face and the dog at her feet both fit
     place: "-bottom-[4%] right-[4%] -rotate-2",
     focus: "object-center",
     aspect: "aspect-[4/5]",

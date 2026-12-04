@@ -6,7 +6,6 @@ import ButtonLink from "@/lib/components/ui/button-link"
 import Eyebrow from "@/lib/components/ui/eyebrow"
 import { waysToWork } from "@/lib/site-data"
 
-// data-footer-sky lets this band continue behind the footer skyline.
 export default function WaysToWork() {
   const [active, setActive] = useState(0)
 
