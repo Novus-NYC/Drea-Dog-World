@@ -55,6 +55,8 @@ export const business = {
   tagline: "Smart love for Brooklyn dogs.",
   slogan: "Your best friend’s best friend.",
   serviceArea: "Brooklyn, NY",
+  // Where Andrea is based. She trains at clients’ homes or in nearby parks.
+  homeBase: { neighborhood: "Bedford-Stuyvesant", postalCode: "11205" },
   yearsExperience: "30+",
   foundedYear: 2002,
   mission:
@@ -88,6 +90,9 @@ export const contact: {
     href: "https://www.yelp.com/biz/drea-dog-world-brooklyn",
   },
 }
+
+// The live address. Update this when the final domain is connected (used for link previews and Google info).
+export const siteUrl = "https://drea-dog-world.vercel.app"
 
 export const blogUrl = "https://dreadogworld.wordpress.com/"
 

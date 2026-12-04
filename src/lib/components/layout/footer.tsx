@@ -2,7 +2,8 @@ import Image from "next/image"
 import Link from "next/link"
 import BadgeLogo from "@/lib/components/ui/badge-logo"
 import { FacebookIcon, InstagramIcon, YelpIcon } from "@/lib/components/icons/social-icons"
-import { blogUrl, business, contact, mainNav, routes } from "@/lib/site-data"
+import ButtonLink from "@/lib/components/ui/button-link"
+import { blogUrl, business, contact, mainNav, primaryCta, routes } from "@/lib/site-data"
 
 const linkClass = "inline-block py-1 no-underline hover:text-white hover:underline"
 
@@ -37,6 +38,9 @@ export default function Footer() {
             <p className="mt-4 max-w-prose">
               {business.owner}, {business.ownerTitle.toLowerCase()}. Serving
               Brooklyn’s pups for over 30 years.
+            </p>
+            <p className="mt-2 max-w-prose">
+              Based in {business.homeBase.neighborhood}. Sessions at your home or a nearby park.
             </p>
             <ul className="mt-5 flex flex-wrap gap-2.5">
               {socialLinks.map(({ label, href, Icon }) => (
@@ -94,6 +98,9 @@ export default function Footer() {
                 </a>
               </li>
             </ul>
+            <ButtonLink href={primaryCta.href} className="mt-5">
+              {primaryCta.label}
+            </ButtonLink>
           </div>
         </div>
 
