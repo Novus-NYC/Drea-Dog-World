@@ -45,5 +45,5 @@ src/
     site-data.ts        All business content
     components/         Sections grouped by page (home, about, testimonials, contact),
                         plus shared layout, ui, and icons
-public/images/          photos, instagram, press, badges, videos, illustrations
+public/images/          photos, reviews, instagram, badges, videos, illustrations
 ```

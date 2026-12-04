@@ -26,7 +26,6 @@ export type Credential = {
 
 export type PressMention = {
   outlet: string
-  logo: string
   headline: string
   note: string
   url?: string
@@ -278,34 +277,29 @@ export const credentials: Credential[] = [
 export const press: PressMention[] = [
   {
     outlet: "The New York Times",
-    logo: "nyt",
     headline: "My Dog Was a Nightmare to Walk. These Tools and Techniques Helped.",
     note: "Wirecutter, by Ivy Elrod",
     url: "https://www.nytimes.com/wirecutter/reviews/dog-leash-training/",
   },
   {
     outlet: "Narratively",
-    logo: "/images/press/narratively.png",
     headline: "Bad Dog/Good Dog",
     note: "Profile and short film",
     url: "https://www.narratively.com/p/bad-doggood-dog",
   },
   {
     outlet: "ShoutoutAtlanta",
-    logo: "/images/press/shoutoutatlanta.png",
     headline: "Meet Andrea Smith, Professional Dog Trainer, Producer",
     note: "Interview, 2023",
     url: "https://shoutoutatlanta.com/meet-andrea-smith-professional-dog-trainer-producer/",
   },
   {
     outlet: "Time Magazine",
-    logo: "time",
     headline: "A Brooklyn dog spa’s socialization space, designed with Andrea’s input",
     note: "Play space design",
   },
   {
     outlet: "Critter Crusades",
-    logo: "critter",
     headline: "Her work with canine rescue teams at the World Trade Center",
     note: "TV interview",
     url: "https://www.youtube.com/watch?v=1SKF7MFDoAs",
