@@ -28,7 +28,7 @@ export default function TestimonialsHero() {
           Their words, <span className="accent whitespace-nowrap">not ours.</span>
         </>
       }
-      lead={`Real clients, real dogs. Seven stories from people who called ${business.nickname} when walks, potty training, or plain old chaos got to be too much.`}
+      lead={`Real clients, real dogs. Ten stories from people who called ${business.nickname} when walks, potty training, or plain old chaos got to be too much.`}
       action={
         <ButtonLink href="#stories" variant="secondary">
           Read the stories

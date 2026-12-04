@@ -39,6 +39,10 @@ export type Testimonial = {
   quote: string
   // The full review, one string per paragraph.
   story: string[]
+  // The client's dog, when we have a photo of them from the review
+  dog?: { name: string; photo: string; alt: string }
+  // Where the review was posted, when it isn't Andrea's own site
+  source?: "Yelp"
 }
 
 // ---------- Business identity ----------
@@ -381,6 +385,60 @@ export const testimonials: Testimonial[] = [
     quote: "She is outstanding, reliable and very good at her job.",
     story: [
       "She is the primary consultant I use for all of my dog adoptions at Molly’s Mutts & Meows, my non-profit animal rescue organization based in Los Angeles. She is outstanding, reliable and very good at her job. I feel lucky to have found someone like Andrea to work with on a regular basis.",
+    ],
+  },
+  {
+    name: "Cassandra A.",
+    headline: "A real southern hound, finally at home",
+    quote: "now barks with enthusiasm to go outside and wags his upright tail like a helicopter",
+    source: "Yelp",
+    dog: {
+      name: "Otis",
+      photo: "/images/reviews/otis.jpg",
+      alt: "Otis, a black and white rescue mix, lying happily on a wooden floor",
+    },
+    story: [
+      "Drea is a FANTASTIC dog trainer and person and we truly don't know where we'd be without her!",
+      "We rescued our dog Otis in September 2019 from hurricane Dorian. He's a 2 year old American Staffie/Basset Hound/Chow/Terrier mix from Florida--a sweet, cuddly, goofy, hunk. Otis was SO ready to be loved and properly cared for, but as he settled into his new home it became clear he had never been socialized, showed physical and emotional signs of severe abuse, and had major anxiety/fear of strangers. We felt in over our heads, and worried Otis might harm someone out of fear (no fault of his own) but felt committed to giving Otis every chance we could to thrive.",
+      "We found Drea on Yelp and were drawn to her experience with rescue dogs in particular. We contacted her right away and had an appointment set up within days. Drea came to our apartment to meet us and Otis and it instantly felt like the stars had aligned. She had total confidence upon meeting him-- no fear, and a great openness and connection with him and us. The first thing she said when she met Otis was \"ok, you guys got yourself a real southern hound!\" We knew we had found the right person.",
+      "Drea observed right from the start that Otis is a pack dog and how important it was going to be for us to grow his pack and take steps to build both his and our confidence. Drea's training method focuses on the role that both owner and pet play and how those roles need to be established and reinforced through commitment, repetition, and positive motivation as the key drivers of success. Over the last 10 months we've learned how to use our voices, bodies and body language to do everything from solidifying Otis' basic obedience skills to being able to take Otis and ourselves out of our comfort zones and introduce new people, places and experiences into our lives.",
+      "The results are tangible--a traumatized rescue who used to cower and tuck his tail between his legs on walks now barks with enthusiasm to go outside and wags his upright tail like a helicopter. Otis' behavior with, and fear of strangers is also noticeably different. His default reaction used to be aggression, but he's learned to control those urges, be calm and put his trust in us that all is okay.",
+      "While we and Otis still have work ahead of us, the tools Drea has and continues to give us have provided invaluable confidence, patience, and a keen understanding of what it means, and what's needed to own and love a rescue pup. We couldn't love our Otis more and we are so grateful to Drea and know she will be a part of our pack for the long haul.",
+    ],
+  },
+  {
+    name: "Jean B.",
+    headline: "The dog I knew he could be",
+    quote: "Within 2 weeks I had a completely different dog",
+    source: "Yelp",
+    dog: {
+      name: "Max",
+      photo: "/images/reviews/max.jpg",
+      alt: "Max, a white mixed breed dog in a black harness, smiling up at the camera on the sidewalk",
+    },
+    story: [
+      "I can't say enough great things about Drea, both as a person and as a professional dog trainer.",
+      "I adopted my dog, Max, earlier this year - he was a cute and friendly little guy and I knew immediately that he was the right dog for me. Max was described as a high-energy but friendly dog by the shelter. He was high-energy for sure, but one by one, the other problems started to come out. Hyperactivity, separation anxiety, chewing, barking, biting - you name it, Max was doing it! I found I was quickly in over my head with this dog.",
+      "Drea was recommended to me without hesitation by both my vet and one of my girlfriend's good friends. That she was immediately mentioned by two unrelated people said a lot to me about her reputation. Though she is a busy and well-known trainer in the Bed-Stuy area, she listened carefully when I called her and found time to meet with me right away.",
+      "Drea's \"intake\" is thorough. My GF joined us so that we could take turns demonstrating how we handled Max and describing his history, steps we'd taken with him and what we hoped to accomplish. The advice came right away, in the form of adjustments to his daily schedule and some exercises we would complete as \"homework\" before the next session. Drea worked with the both of us to make sure we understood both the how and the why, and to make sure we could properly execute the commands to improve consistency for Max.",
+      "The advice was simple but had a huge impact on Max's wellbeing. Drea sought to teach him that indoors is a place of relaxation and self-control, and following our instructions led to safety, fun and rewards. Within 2 weeks I had a completely different dog - the sassy, goofy, yet sweet and loving companion I knew Max could be.",
+      "Drea's methods were positive, with rewards tailored to the dog's individual preferences (treats, toys, or whatever they like best). Communicating with a dog is a physical skill, and she teaches you how to use your voice, hands, expressions and body language to help the dog understand you. She was always available via text whenever we had questions or needed some help.",
+      "In the end, I got 2 great things from Drea - the perfectly-behaved Max I had dreamed of, and the great sense of confidence that I know how to fix anything that might come up with him. The only other thing I wish for is that I had hired her sooner!",
+      "I recommend Drea to anyone looking to solve behavior or obedience issues in their dog, and to anyone looking to get their first dog or puppy and wanting to start on the right foot. You can't go wrong with her!",
+    ],
+  },
+  {
+    name: "Nicole J.",
+    headline: "Starting a new puppy off right",
+    quote: "Drea was very informative and will help with training from start to finish.",
+    source: "Yelp",
+    dog: {
+      name: "Nori",
+      photo: "/images/reviews/nori.jpg",
+      alt: "Nori, a fluffy cream puppy in a lavender sweater, sitting on a rug",
+    },
+    story: [
+      "I found Drea Dog World from a group on FB, she came highly recommended. I have a brand new puppy and wanted to start the training process from the start. Drea was very informative and will help with training from start to finish. She helps with commands, house training, puppy manners and the whole process. We did leash training as well as introduction into dog parks. I would recommend Drea to anyone looking to train a new pup or a older pup. It's hard work and having someone to help and assist with the process goes along way.",
     ],
   },
 ]
