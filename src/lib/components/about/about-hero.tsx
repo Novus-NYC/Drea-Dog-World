@@ -69,7 +69,7 @@ export default function AboutHero() {
             <li
               key={photo.src}
               className={`about-enter absolute w-[30%] ${photo.place}`}
-              style={{ animationDelay: `${200 + index * 140}ms` }}
+              style={{ animationDelay: `${100 + index * 80}ms` }}
             >
               <figure className={`${smallFrame} ${photo.aspect}`}>
                 <Image src={photo.src} alt={photo.alt} fill sizes="(min-width: 1024px) 150px, 1px" className={`object-cover ${photo.focus}`} />

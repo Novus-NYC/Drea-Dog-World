@@ -30,7 +30,7 @@ export default function ScrollReveal() {
           observer.unobserve(entry.target)
         }
       },
-      { rootMargin: "0px 0px -8% 0px" },
+      { rootMargin: "0px 0px -4% 0px" },
     )
 
     elements.filter((el) => !el.classList.contains("is-revealed")).forEach((el) => observer.observe(el))
