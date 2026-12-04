@@ -456,6 +456,16 @@ export const testimonials: Testimonial[] = [
   },
 ]
 
+export type TestimonialWithDog = Testimonial & { dog: NonNullable<Testimonial["dog"]> }
+
+export function pickTestimonials(names: string[]): Testimonial[] {
+  return names.flatMap((name) => testimonials.filter((t) => t.name === name))
+}
+
+export function hasDog(testimonial: Testimonial): testimonial is TestimonialWithDog {
+  return Boolean(testimonial.dog)
+}
+
 // ---------- Socials ----------
 
 export type InstagramPost = {

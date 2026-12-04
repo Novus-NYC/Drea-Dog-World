@@ -2,7 +2,8 @@ import Image from "next/image"
 import PawIcon from "@/lib/components/icons/paw-icon"
 import { YelpIcon } from "@/lib/components/icons/social-icons"
 import Eyebrow from "@/lib/components/ui/eyebrow"
-import { contact, testimonials, type Testimonial } from "@/lib/site-data"
+import Quote from "@/lib/components/ui/quote"
+import { contact, pickTestimonials, type Testimonial } from "@/lib/site-data"
 
 // Small alternating tilts so the clippings look laid down by hand.
 const tilts = ["-rotate-[0.6deg]", "rotate-[0.5deg]", "rotate-[0.4deg]", "-rotate-[0.5deg]"]
@@ -66,7 +67,9 @@ function Clipping({ letter, tilt, spansColumns, endsColumn }: ClippingProps) {
 
       <h3 className={`leading-tight text-red-deep ${featuredPhoto ? "text-[2rem]" : "text-[1.5rem]"}`}>{letter.headline}</h3>
       <blockquote className={`mt-3 font-display font-semibold leading-snug ${featuredPhoto ? "text-xl" : "text-lg"}`}>
-        <p>“{/^[a-z]/.test(letter.quote) ? "…" : ""}{letter.quote}”</p>
+        <p>
+          <Quote text={letter.quote} />
+        </p>
       </blockquote>
       <p className="mt-4 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs font-semibold uppercase tracking-[0.14em]">
         <PawIcon className="w-4 shrink-0 text-red" />
@@ -91,7 +94,7 @@ function Clipping({ letter, tilt, spansColumns, endsColumn }: ClippingProps) {
 }
 
 export default function Letters() {
-  const letters = order.flatMap((name) => testimonials.filter((t) => t.name === name))
+  const letters = pickTestimonials(order)
 
   return (
     <section
