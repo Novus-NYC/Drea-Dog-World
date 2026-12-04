@@ -29,10 +29,10 @@ export default function HerStory() {
           </blockquote>
         </div>
 
-        <ol className="relative before:absolute before:bottom-2.5 before:left-[39px] before:top-2.5 before:w-0.5 before:bg-[repeating-linear-gradient(var(--color-red)_0_8px,transparent_8px_14px)] before:content-['']">
+        <ol className="relative before:absolute before:bottom-2.5 before:left-[43px] before:top-2.5 before:w-0.5 before:bg-[repeating-linear-gradient(var(--color-red)_0_8px,transparent_8px_14px)] before:content-['']">
           {storyTimeline.map((step) => (
-            <li key={step.title} className="relative grid grid-cols-[80px_1fr] gap-4 pb-7 last:pb-0 sm:gap-5">
-              <span className="relative z-[1] min-w-[68px] self-start justify-self-center rounded-full border-2 border-red bg-sheet px-2.5 py-1 text-center font-display text-[0.9375rem] font-semibold text-red-deep">
+            <li key={step.title} className="relative grid grid-cols-[88px_1fr] gap-4 pb-7 last:pb-0 sm:gap-5">
+              <span className="relative z-[1] min-w-[68px] self-start justify-self-center whitespace-nowrap rounded-full border-2 border-red bg-sheet px-2.5 py-1 text-center font-display text-[0.9375rem] font-semibold text-red-deep">
                 {step.when}
               </span>
               <div>

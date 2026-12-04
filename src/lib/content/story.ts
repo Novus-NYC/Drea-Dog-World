@@ -15,7 +15,7 @@ export type PressMention = {
 
 export const storyTimeline: { when: string; title: string; text: string }[] = [
   {
-    when: "Then",
+    when: "Pre-2001",
     title: "Psychology studies",
     text: "Studied psychology at Mount Vernon College in Washington, D.C. Before training dogs, she also worked as a runway model.",
   },
@@ -30,7 +30,7 @@ export const storyTimeline: { when: string; title: string; text: string }[] = [
     text: "Founded her own training business in Brooklyn.",
   },
   {
-    when: "Since",
+    when: "2010s",
     title: "Rescue on screen",
     text: "Producer and host of dog rescue TV projects, including Brooklyn Bites Back with Drea Smith.",
   },
