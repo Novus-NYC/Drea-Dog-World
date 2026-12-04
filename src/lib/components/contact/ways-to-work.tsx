@@ -12,7 +12,7 @@ export default function WaysToWork() {
   const [active, setActive] = useState(0)
 
   return (
-    <section aria-labelledby="ways-heading" data-footer-sky="band" className="bg-band pb-16 pt-24 lg:pb-20 lg:pt-[110px]">
+    <section id="ways" aria-labelledby="ways-heading" data-footer-sky="band" className="bg-band pb-16 pt-24 lg:pb-20 lg:pt-[110px]">
       <div className="mx-auto max-w-content px-gutter">
         {/* Phones: heading, photo, then the services. Desktop: photo on the left, heading and services stacked on the right. */}
         <div className="grid gap-x-16 gap-y-10 lg:grid-cols-[0.8fr_1.2fr] lg:grid-rows-[auto_1fr]">

@@ -10,7 +10,8 @@ type IssueCardProps = {
   tilt: number
 }
 
-const face = "absolute inset-0 grid content-center rounded-card p-5 [backface-visibility:hidden]"
+// Two cards sit side by side on phones, so padding and text step down below the sm breakpoint.
+const face = "absolute inset-0 grid content-center rounded-card p-4 [backface-visibility:hidden] sm:p-5"
 
 export default function IssueCard({ item, dark = false, tilt }: IssueCardProps) {
   const [flipped, setFlipped] = useState(false)
@@ -32,13 +33,13 @@ export default function IssueCard({ item, dark = false, tilt }: IssueCardProps) 
             aria-hidden={flipped}
             className={`${face} pb-11 shadow-soft ${dark ? "bg-deep text-white" : "border-2 border-line bg-sheet text-ink"}`}
           >
-            <span className={`accent text-base ${dark ? "text-blush" : "text-blue"}`}>Issue:</span>
-            <span className="mt-1 font-display text-[clamp(1.875rem,2.8vw,2.375rem)] font-semibold italic leading-[1.1]">
+            <span className={`accent text-sm sm:text-base ${dark ? "text-blush" : "text-blue"}`}>Issue:</span>
+            <span className="mt-1 font-display text-[1.375rem] font-semibold italic leading-[1.1] sm:text-[clamp(1.75rem,2.5vw,2.125rem)]">
               {item.issue}
             </span>
-            <span className="absolute inset-x-5 bottom-3 flex items-center justify-between text-[0.8125rem] font-semibold uppercase tracking-[0.12em]">
+            <span className="absolute inset-x-4 bottom-3 flex items-center justify-between text-[0.6875rem] font-semibold uppercase tracking-[0.12em] sm:inset-x-5 sm:text-[0.8125rem]">
               <span className="opacity-75">Tip inside</span>
-              <PawIcon className="w-7 text-red" />
+              <PawIcon className="w-6 text-red sm:w-7" />
             </span>
           </span>
 
@@ -46,8 +47,8 @@ export default function IssueCard({ item, dark = false, tilt }: IssueCardProps) 
             aria-hidden={!flipped}
             className={`${face} bg-red text-sheet shadow-lift [transform:rotateY(180deg)]`}
           >
-            <span className="text-[0.8125rem] font-semibold uppercase tracking-[0.12em]">{item.issue} · Drea’s tip</span>
-            <span className="mt-2 font-display text-[1.1875rem] leading-snug">{item.tip}</span>
+            <span className="text-[0.6875rem] font-semibold uppercase tracking-[0.12em] sm:text-[0.8125rem]">{item.issue} · Drea’s tip</span>
+            <span className="mt-1.5 font-display text-[0.9375rem] leading-snug sm:mt-2 sm:text-[1.1875rem]">{item.tip}</span>
           </span>
         </span>
       </button>
