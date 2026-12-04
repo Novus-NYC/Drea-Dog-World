@@ -1,8 +1,6 @@
 import { business, contact, siteUrl, trainingTypes } from "@/lib/site-data"
 
-// LocalBusiness structured data: hidden info that tells Google this is a Brooklyn dog trainer,
-// with her phone, area, and profiles. Reviews are left out on purpose: Google ignores ratings
-// a business publishes about itself, and marking them up can be flagged.
+// Reviews are omitted on purpose: Google ignores ratings a business publishes about itself.
 export default function BusinessSchema() {
   const phoneDigits = contact.phone.href.replace("tel:", "")
 

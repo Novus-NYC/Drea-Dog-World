@@ -7,7 +7,7 @@ import { blogUrl, business, contact, contactMethods, mainNav, primaryCta, routes
 
 const linkClass = "inline-block py-1 no-underline hover:text-white hover:underline"
 
-// The old blog only lives in the footer now, since its posts are from 2010.
+// The blog's posts are from 2010, so it is linked from the footer only.
 const footerPages = [...mainNav, { label: "Blog archive", href: blogUrl, external: true }]
 
 const socialLinks = [

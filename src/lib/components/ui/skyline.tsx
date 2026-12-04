@@ -1,8 +1,6 @@
 import Image from "next/image"
 
 type SkylineProps = {
-  // Compact is the shorter row of small brownstones under the interior page heroes,
-  // so it doesn't look like a copy of the homepage and footer skyline.
   compact?: boolean
 }
 

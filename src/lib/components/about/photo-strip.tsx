@@ -1,7 +1,5 @@
 import Image from "next/image"
 
-// A photo-booth style divider between sections: a dark band with a row of everyday moments, no heading.
-// Desktop: seven photos fill the width. Phones: the strip scrolls sideways.
 const photos = [
   {
     src: "/images/photos/vintage-fifth-avenue.jpg",

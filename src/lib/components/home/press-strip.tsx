@@ -2,8 +2,6 @@ import Link from "next/link"
 import { Fragment } from "react"
 import { press, routes, type PressMention } from "@/lib/site-data"
 
-// Every outlet is set the same way: its name in the serif, in cream, at one size.
-// The order they appear in the strip (the About page keeps its own order).
 const stripOrder = ["The New York Times", "Time Magazine", "Narratively", "ShoutoutAtlanta", "Critter Crusades"]
 const outlets = stripOrder.flatMap((name) => press.filter((item) => item.outlet === name))
 
@@ -32,8 +30,7 @@ const separator = (
   </span>
 )
 
-// Phones and tablets: the names scroll past. Drawn twice so the loop never shows a gap;
-// both copies are hidden from screen readers (the sentence below reads the list once).
+// Drawn twice for a seamless loop. Both copies are hidden from screen readers; the sentence below reads the list once.
 function Track() {
   return (
     <div aria-hidden="true" className="press-set flex items-center gap-[34px] pr-[34px]">
@@ -49,8 +46,6 @@ function Track() {
 
 const outletList = outlets.map((item) => item.outlet).join(", ").replace(/, ([^,]*)$/, " and $1")
 
-// A thin dark press bar under the hero that matches the skyline and footer.
-// On wide screens (1280px+) all five names fit, so it stands still as one row instead of scrolling.
 export default function PressStrip() {
   return (
     <section aria-label="Press" className="press-bar border-y border-ink-edge bg-ink text-sheet">
@@ -67,7 +62,6 @@ export default function PressStrip() {
           </div>
         </div>
 
-        {/* Names and stars alternate as equal flex items, so each star sits centered between two names */}
         <div className="hidden flex-1 items-center justify-between gap-4 px-6 xl:flex">
           {outlets.map((item, index) => (
             <Fragment key={item.outlet}>

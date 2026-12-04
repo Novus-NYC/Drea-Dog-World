@@ -3,9 +3,6 @@ import ButtonLink from "@/lib/components/ui/button-link"
 import PageHero from "@/lib/components/ui/page-hero"
 import { business } from "@/lib/site-data"
 
-// One big photo with three smaller ones tucked around its edges, all chosen so Andrea's face reads even when small.
-// Big photo: cream inset line, hairline offset, and a patch of halftone dots peeking out behind.
-// Small photos: cream inset line and a soft glow (shadow), tilted a touch like prints laid on top.
 const bigPhoto = {
   src: "/images/photos/dog-mural-poodle.jpg",
   alt: "Andrea holding a poodle at a picnic table in front of a mural of dogs in astronaut suits",
@@ -22,7 +19,7 @@ const smallPhotos = [
   {
     src: "/images/photos/sidewalk-pit-bull-closeup.jpg",
     alt: "Andrea on a tree-lined Brooklyn sidewalk with a pit bull at her feet",
-    // Portrait so both her face and the dog at her feet fit
+    // Portrait so her face and the dog at her feet both fit
     place: "-bottom-[4%] right-[4%] -rotate-2",
     focus: "object-center",
     aspect: "aspect-[4/5]",

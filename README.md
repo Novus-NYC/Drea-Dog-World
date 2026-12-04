@@ -17,7 +17,7 @@ Built by [Novus](https://novusnyc.org) following the Novus build standard in `CL
 
 ## Business details
 
-All business content (contact info, services, press, reviews, videos, photos) lives in one file: `src/lib/site-data.ts`. Edit that file to change text on the site.
+All business content lives in `src/lib/content/`, one file per topic: `business.ts` (contact info, links, navigation), `services.ts`, `story.ts` (timeline, credentials, press), `testimonials.ts`, and `media.ts` (Instagram and videos). Components import it through `src/lib/site-data.ts`.
 
 ## Tech stack
 
@@ -42,7 +42,8 @@ npm run build        # stop the dev server first
 src/
   app/                  Pages (one folder per route), layout, global styles, favicon
   lib/
-    site-data.ts        All business content
+    content/            All business content, one file per topic
+    site-data.ts        Re-exports the content for components
     components/         Sections grouped by page (home, about, testimonials, contact),
                         plus shared layout, ui, and icons
 public/images/          photos, reviews, instagram, badges, videos, illustrations

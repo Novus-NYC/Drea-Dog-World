@@ -4,7 +4,6 @@ import { credentials, press, type PressMention } from "@/lib/site-data"
 function OutletColumn({ item }: { item: PressMention }) {
   const content = (
     <>
-      {/* Every outlet as its name in the serif, the same size, so the row reads as one set */}
       <span className="font-display text-xl font-semibold leading-tight">{item.outlet}</span>
       <span className="text-small text-steel">
         {item.note}

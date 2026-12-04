@@ -10,7 +10,6 @@ type IssueCardProps = {
   tilt: number
 }
 
-// Two cards sit side by side on phones, so padding and text step down below the sm breakpoint.
 const face = "absolute inset-0 grid content-center rounded-card p-4 [backface-visibility:hidden] sm:p-5"
 
 export default function IssueCard({ item, dark = false, tilt }: IssueCardProps) {

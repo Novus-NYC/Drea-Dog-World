@@ -2,8 +2,7 @@ import ButtonLink from "@/lib/components/ui/button-link"
 import PageHero from "@/lib/components/ui/page-hero"
 import { business } from "@/lib/site-data"
 
-// Other lines from the reviews, so none repeat the highlights further down the page.
-// Each one appears word for word in that client's full story in site-data.
+// Word-for-word lines from the full reviews that don't repeat any highlight on the page.
 const notes = [
   {
     name: "Stephanie Benson, M.A.",

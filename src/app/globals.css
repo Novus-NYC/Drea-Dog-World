@@ -87,8 +87,7 @@
     color: var(--color-red);
   }
 
-  /* Cream wash over the homepage hero photo: strong enough behind the text to read, light enough
-     everywhere else that the stoop and brownstone still show. */
+  /* Strong behind the text, fading out so the brownstone photo still shows */
   .hero-wash {
     background: color-mix(in srgb, var(--color-paper) 76%, transparent);
   }
@@ -130,9 +129,6 @@
     transform: translate(var(--frame-x, 10px), var(--frame-y, 10px));
   }
 
-  /* Frame add-ons, used on top of .frame */
-
-  /* Thin cream line just inside the photo edge */
   .frame-inset::after {
     content: "";
     position: absolute;
@@ -143,7 +139,6 @@
     pointer-events: none;
   }
 
-  /* Swaps the hairline offset for a brownstone brick pattern */
   .frame-brick::before {
     border: 0;
     opacity: 0.85;
@@ -156,7 +151,6 @@
     background-position: 0 0, 0 0, 16px 16px;
   }
 
-  /* Torn paper edge between sections */
   .torn-edges {
     clip-path: polygon(0 24px, 6% 6px, 14% 22px, 25% 4px, 38% 20px, 52% 5px, 66% 21px, 79% 4px, 90% 20px, 100% 6px, 100% calc(100% - 18px), 92% 100%, 80% calc(100% - 14px), 64% 100%, 48% calc(100% - 18px), 30% 100%, 14% calc(100% - 12px), 0 100%);
   }
@@ -176,13 +170,11 @@
     box-decoration-break: clone;
   }
 
-  /* The same tear on the top edge only */
   .torn-top {
     clip-path: polygon(0 24px, 6% 6px, 14% 22px, 25% 4px, 38% 20px, 52% 5px, 66% 21px, 79% 4px, 90% 20px, 100% 6px, 100% 100%, 0 100%);
   }
 
-  /* Footer skyline background: the page color by default. A page whose last section
-     has data-footer-sky="band" gets the band color, so that section runs behind the buildings. */
+  /* A page whose last section has data-footer-sky="band" continues that color behind the footer skyline */
   .footer-sky {
     background: var(--color-paper);
   }
@@ -191,7 +183,6 @@
     background: var(--color-band);
   }
 
-  /* Sideways-scrolling rows that still swipe but don't show a scrollbar (About photo strip on phones) */
   .no-scrollbar {
     scrollbar-width: none;
   }
@@ -200,7 +191,6 @@
     display: none;
   }
 
-  /* A few faint stars in the upper part of the night hero sky (Contact) */
   .night-stars::before {
     content: "";
     position: absolute;
@@ -318,7 +308,6 @@
     animation: step-in 350ms ease-out both;
   }
 
-  /* On send: the letterpress logo stamps the card, then the card slides away */
   .letter-stamp {
     opacity: 0;
     transform: rotate(-12deg) scale(2.4);

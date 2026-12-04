@@ -5,10 +5,8 @@ import Eyebrow from "@/lib/components/ui/eyebrow"
 import Quote from "@/lib/components/ui/quote"
 import { hasDog, pickTestimonials, routes } from "@/lib/site-data"
 
-// The three Yelp reviews that came with photos of the dog. The Testimonials page has every review in full.
 const featured = ["Cassandra A.", "Jean B.", "Nicole J."]
 
-// Outlined box with a solid offset shadow; the dog's round portrait gets the same treatment so they match.
 const boxClass = "rounded-frame border-[1.5px] border-ink bg-sheet shadow-[6px_6px_0_var(--color-ink)]"
 
 function Stars() {

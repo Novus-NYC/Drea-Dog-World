@@ -14,7 +14,6 @@ export default function ContactHero() {
       }
       lead="Tell Andrea what’s going on with your dog. She’ll tell you where she’d start."
     >
-      {/* The letterpress badge, tilted like a seal */}
       <BadgeLogo className="enter-rise mx-auto w-48 rotate-[8deg] drop-shadow-[0_14px_22px_rgba(43,35,33,0.25)]" />
     </PageHero>
   )

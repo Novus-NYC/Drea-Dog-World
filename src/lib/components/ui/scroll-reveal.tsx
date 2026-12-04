@@ -5,11 +5,8 @@ import { useEffect } from "react"
 
 const selector = "[data-reveal], [data-reveal-stagger]"
 
-// Mounted once in the root layout. Fades content up as it scrolls into view:
-// - data-reveal: the element itself fades up
-// - data-reveal-stagger: its children fade up one after another
-// Content is only hidden after this runs (via the reveal-ready class on <html>), so the page
-// stays fully visible without JavaScript. Anything already on screen is revealed right away.
+// Fades in [data-reveal] elements and the children of [data-reveal-stagger] as they scroll into view.
+// Content is only hidden once this runs, so the page stays fully visible without JavaScript.
 export default function ScrollReveal() {
   const pathname = usePathname()
 

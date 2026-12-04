@@ -13,7 +13,6 @@ const workSans = Work_Sans({ weight: ["400", "600", "700"], subsets: ["latin"], 
 const fontVariables = [fraunces.variable, workSans.variable].join(" ")
 
 export const metadata: Metadata = {
-  // Lets link previews use full addresses for the preview image (opengraph-image.jpg in this folder)
   metadataBase: new URL(siteUrl),
   openGraph: { type: "website", siteName: business.name, locale: "en_US" },
   twitter: { card: "summary_large_image" },

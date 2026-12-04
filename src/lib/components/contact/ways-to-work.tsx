@@ -6,15 +6,13 @@ import ButtonLink from "@/lib/components/ui/button-link"
 import Eyebrow from "@/lib/components/ui/eyebrow"
 import { waysToWork } from "@/lib/site-data"
 
-// The last section on the page. Its band color carries on behind the footer skyline (see data-footer-sky in globals.css).
-// Hovering, focusing, or tapping a service swaps the framed photo to that kind of work.
+// data-footer-sky lets this band continue behind the footer skyline.
 export default function WaysToWork() {
   const [active, setActive] = useState(0)
 
   return (
     <section id="ways" aria-labelledby="ways-heading" data-footer-sky="band" className="bg-band pb-16 pt-24 lg:pb-20 lg:pt-[110px]">
       <div className="mx-auto max-w-content px-gutter">
-        {/* Phones: heading, photo, then the services. Desktop: photo on the left, heading and services stacked on the right. */}
         <div className="grid gap-x-16 gap-y-10 lg:grid-cols-[0.8fr_1.2fr] lg:grid-rows-[auto_1fr]">
           <div className="lg:col-start-2 lg:row-start-1">
             <Eyebrow>Ways to work together</Eyebrow>
@@ -22,8 +20,6 @@ export default function WaysToWork() {
               Every plan is made for <span className="block">your dog.</span>
             </h2>
           </div>
-
-          {/* Same frame as the homepage About photo: cream inset line and a brick offset. All four photos are stacked and the active one fades in. */}
           <figure className="frame frame-inset frame-brick mx-auto aspect-[4/5] self-center lg:col-start-1 lg:row-span-2 lg:row-start-1 w-[min(420px,calc(100%-16px))] shadow-soft outline-sheet [--frame-x:-16px] [--frame-y:16px]">
             {waysToWork.map((way, index) => (
               <Image

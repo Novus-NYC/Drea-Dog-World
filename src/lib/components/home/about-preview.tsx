@@ -11,7 +11,6 @@ const highlights = [
   "Bully breeds need love too",
 ]
 
-
 export default function AboutPreview() {
   return (
     <section

@@ -5,11 +5,9 @@ import Eyebrow from "@/lib/components/ui/eyebrow"
 import Quote from "@/lib/components/ui/quote"
 import { contact, pickTestimonials, type Testimonial } from "@/lib/site-data"
 
-// Small alternating tilts so the clippings look laid down by hand.
 const tilts = ["-rotate-[0.6deg]", "rotate-[0.5deg]", "rotate-[0.4deg]", "-rotate-[0.5deg]"]
 
-// Display order picked so both columns end at about the same height on desktop:
-// Otis's story leads across both columns as the featured card, then the rest fill two columns.
+// Ordered so both desktop columns end at about the same height. The first story is the featured card.
 const order = [
   "Cassandra A.",
   "Liz Maccie",
@@ -22,10 +20,9 @@ const order = [
   "Nicholas Phillips",
   "Molly Wootton",
 ]
-// The card after which the first column ends (counting from 0, featured card included)
+// Index of the card that ends the first column
 const lastInFirstColumn = 4
 
-// Shows a paragraph of the full review with the short excerpt highlighted inside it.
 function StoryParagraph({ text, excerpt }: { text: string; excerpt: string }) {
   if (!text.includes(excerpt)) return <p>{text}</p>
   const [before, after] = text.split(excerpt)
@@ -45,7 +42,6 @@ type ClippingProps = { letter: Testimonial; tilt: string; spansColumns: boolean;
 
 function Clipping({ letter, tilt, spansColumns, endsColumn }: ClippingProps) {
   const { dog } = letter
-  // The featured card puts a big photo beside the text; other cards tuck a small photo in the corner.
   const featuredPhoto = spansColumns && dog
 
   return (
@@ -55,7 +51,6 @@ function Clipping({ letter, tilt, spansColumns, endsColumn }: ClippingProps) {
       {dog && (
         <figure
           className={
-            // The same photo frame used across the site: a hairline offset behind (and a cream inset line on the big one)
             featuredPhoto
               ? "frame frame-inset mb-8 aspect-square w-[calc(100%-10px)] max-w-[250px] outline-sheet [--frame-x:10px] [--frame-y:10px] md:row-span-5 md:mb-0"
               : "frame float-right mb-4 ml-4 mr-1.5 aspect-square w-24 outline-sheet [--frame-x:6px] [--frame-y:6px] sm:w-28"

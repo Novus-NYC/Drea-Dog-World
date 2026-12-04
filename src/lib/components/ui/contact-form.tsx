@@ -106,7 +106,6 @@ export default function ContactForm() {
     const subject = `Note from ${name || "the website"}`
     window.location.href = `${contact.email.href}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join("\n"))}`
 
-    // The logo stamps the card, then the card slides away before the thank-you appears.
     setStatus("sending")
     setTimeout(() => setStatus("sent"), prefersReducedMotion() ? 0 : 1700)
   }
@@ -151,7 +150,6 @@ export default function ContactForm() {
         aria-label={`Note to ${business.nickname}`}
         className="letter relative rounded-frame bg-sheet p-5 shadow-soft sm:p-8"
       >
-        {/* The letterpress logo that stamps the card when it is sent */}
         <span aria-hidden="true" className="letter-stamp absolute right-5 top-16 z-[2] w-28 sm:right-8 sm:w-32">
           <BadgeLogo className="w-full" />
         </span>

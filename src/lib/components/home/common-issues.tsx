@@ -30,7 +30,6 @@ export default function CommonIssues() {
           ))}
         </ul>
 
-        {/* What Drea offers, as a plain list (no cards) linking to the full section on the Contact page */}
         <div data-reveal className="mt-16 border-t-2 border-ink pt-8">
           <div className="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2">
             <h3 className="text-[1.75rem]">Ways to work with {business.nickname}</h3>

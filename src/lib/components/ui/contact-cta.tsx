@@ -8,11 +8,9 @@ type ContactCtaProps = {
   title: string
   accent: string
   text: string
-  // Torn top edge into the section above. Turn it off when a straight edge reads better (like under the About photo strip).
   torn?: boolean
 }
 
-// The closing "get in touch" section at the end of a page.
 export default function ContactCta({ eyebrow, title, accent, text, torn = true }: ContactCtaProps) {
   return (
     <section
