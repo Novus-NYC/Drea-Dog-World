@@ -80,17 +80,20 @@
     color: var(--color-red);
   }
 
+  /* Cream wash over the homepage hero photo: strong enough behind the text to read, light enough
+     everywhere else that the stoop and brownstone still show. */
   .hero-wash {
-    background: color-mix(in srgb, var(--color-paper) 86%, transparent);
+    background: color-mix(in srgb, var(--color-paper) 76%, transparent);
   }
 
   @media (min-width: 1024px) {
     .hero-wash {
       background: linear-gradient(
         90deg,
-        color-mix(in srgb, var(--color-paper) 88%, transparent) 0%,
-        color-mix(in srgb, var(--color-paper) 62%, transparent) 45%,
-        color-mix(in srgb, var(--color-paper) 10%, transparent) 100%
+        color-mix(in srgb, var(--color-paper) 84%, transparent) 0%,
+        color-mix(in srgb, var(--color-paper) 70%, transparent) 30%,
+        color-mix(in srgb, var(--color-paper) 30%, transparent) 50%,
+        transparent 68%
       );
     }
   }
