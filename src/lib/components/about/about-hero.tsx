@@ -60,7 +60,7 @@ export default function AboutHero() {
       <div className="relative mx-auto aspect-[6/5] w-full max-w-[480px]">
         <span aria-hidden="true" className={`absolute left-[6%] top-0 h-[38%] w-[40%] text-red-deep opacity-40 ${halftone}`} />
 
-        <figure className="about-enter frame frame-inset absolute left-[17%] top-[9%] aspect-square w-[62%] shadow-soft outline-sheet [--frame-x:10px] [--frame-y:10px]">
+        <figure className="enter-rise frame frame-inset absolute left-[17%] top-[9%] aspect-square w-[62%] shadow-soft outline-sheet [--frame-x:10px] [--frame-y:10px]">
           <Image src={bigPhoto.src} alt={bigPhoto.alt} fill preload sizes="(min-width: 1024px) 300px, 1px" className="object-cover object-[center_45%]" />
         </figure>
 
@@ -68,7 +68,7 @@ export default function AboutHero() {
           {smallPhotos.map((photo, index) => (
             <li
               key={photo.src}
-              className={`about-enter absolute w-[30%] ${photo.place}`}
+              className={`enter-rise absolute w-[30%] ${photo.place}`}
               style={{ animationDelay: `${100 + index * 80}ms` }}
             >
               <figure className={`${smallFrame} ${photo.aspect}`}>

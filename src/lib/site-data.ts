@@ -181,14 +181,6 @@ export const waysToWork: WayToWork[] = [
   },
 ]
 
-export const specialties: string[] = [
-  "Stressed dogs",
-  "Fearful dogs",
-  "Reactive dogs",
-  "Rescues",
-  "Bully breeds",
-]
-
 export const fourPs: { name: string; description: string }[] = [
   { name: "Practice", description: "Short, regular sessions beat one big one." },
   { name: "Patience", description: "Every dog learns at its own speed." },

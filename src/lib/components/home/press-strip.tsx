@@ -53,9 +53,9 @@ const outletList = outlets.map((item) => item.outlet).join(", ").replace(/, ([^,
 // On wide screens (1280px+) all five names fit, so it stands still as one row instead of scrolling.
 export default function PressStrip() {
   return (
-    <section aria-label="Press" className="press-bar border-y border-[#3d2e28] bg-ink text-sheet">
+    <section aria-label="Press" className="press-bar border-y border-ink-edge bg-ink text-sheet">
       <div className="mx-auto flex h-[72px] max-w-content items-center gap-[22px] px-gutter max-md:px-0">
-        <span className="shrink-0 text-[11.5px] font-bold uppercase tracking-[0.18em] text-[#c9b8aa] max-md:hidden">
+        <span className="shrink-0 text-[11.5px] font-bold uppercase tracking-[0.18em] text-ink-label max-md:hidden">
           As seen in
         </span>
 

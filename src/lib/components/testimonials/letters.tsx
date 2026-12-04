@@ -121,7 +121,7 @@ export default function Letters() {
 
         </ul>
 
-        <div className="mt-6 flex flex-col items-start gap-4 border-t border-dashed border-[color-mix(in_srgb,var(--color-ink)_25%,transparent)] pt-7 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-6 flex flex-col items-start gap-4 border-t border-dashed border-rule pt-7 sm:flex-row sm:items-center sm:justify-between">
           <p className="font-display text-xl font-semibold">
             Want more? Read more reviews on Yelp.
           </p>

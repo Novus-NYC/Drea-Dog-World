@@ -10,7 +10,7 @@ const sizes = {
     value: "text-xl",
   },
   lg: {
-    list: "border-t border-[color-mix(in_srgb,var(--color-ink)_25%,transparent)]",
+    list: "border-t border-rule",
     item: "border-b border-[color-mix(in_srgb,var(--color-ink)_15%,transparent)]",
     value: "text-[1.375rem]",
   },

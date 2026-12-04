@@ -21,6 +21,13 @@
   /* Small accents */
   --color-blush: #f3c9a8;      /* warm text and focus rings on dark backgrounds */
 
+  /* Derived tones */
+  --color-rule: color-mix(in srgb, var(--color-ink) 25%, transparent);
+  --color-sheet-muted: color-mix(in srgb, var(--color-sheet) 85%, transparent);
+  --color-deep-divider: color-mix(in srgb, var(--color-sheet) 16%, var(--color-deep));
+  --color-ink-edge: #3d2e28;
+  --color-ink-label: #c9b8aa;
+
   /* Layout */
   --header-height: 64px;
 }
@@ -262,12 +269,12 @@
 
   /* ---------- Hero entrances (interior page heroes) ---------- */
 
-  .about-enter {
-    animation: about-enter 450ms cubic-bezier(0.2, 0.7, 0.3, 1) both;
+  .enter-rise {
+    animation: enter-rise 450ms cubic-bezier(0.2, 0.7, 0.3, 1) both;
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .about-enter {
+    .enter-rise {
       animation: none;
     }
   }
@@ -337,7 +344,7 @@
 
 /* ---------- Animations ---------- */
 
-@keyframes about-enter {
+@keyframes enter-rise {
   from {
     opacity: 0;
     transform: translateY(18px) scale(0.97);

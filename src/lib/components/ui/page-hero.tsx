@@ -45,7 +45,7 @@ export default function PageHero({ id, eyebrow, title, lead, tone, action, child
           <h1 id={id} className={`text-display ${dark ? "text-sheet [&_.accent]:text-blush" : ""}`}>
             {title}
           </h1>
-          <p className={`mt-5 max-w-[32em] text-lead ${dark ? "text-[color-mix(in_srgb,var(--color-sheet)_85%,transparent)]" : ""}`}>
+          <p className={`mt-5 max-w-[32em] text-lead ${dark ? "text-sheet-muted" : ""}`}>
             {lead}
           </p>
           {action && <div className="mt-7">{action}</div>}

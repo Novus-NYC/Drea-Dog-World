@@ -37,7 +37,7 @@ export default function TestimonialsHero() {
     >
       <ul aria-label="A few words from clients" className="grid">
         {notes.map(({ name, line, place }) => (
-          <li key={name} className={`about-enter relative max-w-[340px] rounded-frame bg-sheet px-6 py-5 shadow-lift ${place}`}>
+          <li key={name} className={`enter-rise relative max-w-[340px] rounded-frame bg-sheet px-6 py-5 shadow-lift ${place}`}>
             <p className="font-display text-lg font-semibold leading-snug">“{line}”</p>
             <p className="mt-2 text-xs font-semibold uppercase tracking-[0.14em] text-red-deep">{name}</p>
           </li>
