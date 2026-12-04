@@ -11,7 +11,6 @@ const highlights = [
   "Bully breeds need love too",
 ]
 
-const badges = credentials.flatMap((item) => (item.badge ? [item.badge] : []))
 
 export default function AboutPreview() {
   return (
@@ -82,16 +81,8 @@ export default function AboutPreview() {
             {business.owner}, {business.ownerTitle.toLowerCase()}
           </p>
 
-          <div className="mt-8 flex flex-wrap items-center justify-between gap-6">
+          <div className="mt-8">
             <ButtonLink href={routes.about}>Read Andrea’s story</ButtonLink>
-
-            <ul aria-label="Credentials" className="flex items-center gap-4">
-              {badges.map((badge) => (
-                <li key={badge.src}>
-                  <Image src={badge.src} alt={badge.alt} width={84} height={84} className="mix-blend-multiply" />
-                </li>
-              ))}
-            </ul>
           </div>
         </div>
       </div>

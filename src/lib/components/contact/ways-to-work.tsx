@@ -19,7 +19,7 @@ export default function WaysToWork() {
           <div className="lg:col-start-2 lg:row-start-1">
             <Eyebrow>Ways to work together</Eyebrow>
             <h2 id="ways-heading" className="text-heading">
-              Every plan is made for <span className="accent block">your dog.</span>
+              Every plan is made for <span className="block">your dog.</span>
             </h2>
           </div>
 
@@ -70,7 +70,7 @@ export default function WaysToWork() {
 
         <div className="mt-14 flex flex-wrap items-center justify-between gap-6 border-t-2 border-ink pt-8">
           <p className="font-display text-xl font-semibold">
-            No price list. <span className="accent">Andrea quotes once she knows your dog.</span>
+            No price list. Andrea quotes once she knows your dog.
           </p>
           <ButtonLink href="#get-in-touch">Tell Drea about your dog</ButtonLink>
         </div>

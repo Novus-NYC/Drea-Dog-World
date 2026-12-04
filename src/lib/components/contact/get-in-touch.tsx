@@ -20,10 +20,10 @@ export default function GetInTouch() {
       <div data-reveal className="mx-auto grid max-w-content items-start gap-12 px-gutter lg:grid-cols-[0.8fr_1.2fr] lg:gap-14">
         <div>
           <Eyebrow>Get in touch</Eyebrow>
-          <h2 id="get-in-touch-heading" className="text-heading">
-            Tell {business.nickname} about <span className="accent whitespace-nowrap">your dog.</span>
+          <h2 id="get-in-touch-heading" className="sr-only">
+            Get in touch
           </h2>
-          <p className="mt-4 max-w-[30em] text-lead">
+          <p className="max-w-[30em] text-lead">
             A few quick questions, then a short note. She’ll write back with where she would start.
           </p>
 

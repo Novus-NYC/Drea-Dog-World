@@ -15,7 +15,7 @@ export default function Contact() {
         <div>
           <Eyebrow>Contact</Eyebrow>
           <h2 id="contact-heading" className="text-heading">
-            Tell {business.nickname} about <span className="accent whitespace-nowrap">your dog.</span>
+            Tell {business.nickname} about <span className="whitespace-nowrap">your dog.</span>
           </h2>
           <p className="mt-4 max-w-[30em] text-lead">
             A few quick questions, then a short note. She’ll write back with where she would start.

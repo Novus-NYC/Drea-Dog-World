@@ -44,9 +44,9 @@ export default function IssueCard({ item, dark = false, tilt }: IssueCardProps) 
 
           <span
             aria-hidden={!flipped}
-            className={`${face} bg-blue text-sheet shadow-lift [transform:rotateY(180deg)]`}
+            className={`${face} bg-red text-sheet shadow-lift [transform:rotateY(180deg)]`}
           >
-            <span className="accent text-lg text-blush">Drea’s tip</span>
+            <span className="text-[0.8125rem] font-semibold uppercase tracking-[0.12em]">{item.issue} · Drea’s tip</span>
             <span className="mt-2 font-display text-[1.1875rem] leading-snug">{item.tip}</span>
           </span>
         </span>

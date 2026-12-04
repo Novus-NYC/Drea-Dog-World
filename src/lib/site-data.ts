@@ -106,7 +106,6 @@ export const mainNav: NavLink[] = [
   { label: "Home", href: routes.home },
   { label: "About", href: routes.about },
   { label: "Testimonials", href: routes.testimonials },
-  { label: "Blog", href: blogUrl, external: true },
   { label: "Contact", href: routes.contact },
 ]
 
@@ -244,7 +243,7 @@ export const storyTimeline: { when: string; title: string; text: string }[] = [
   },
   {
     when: "Today",
-    title: "30+ years in",
+    title: "30+ years with dogs",
     text: "Still training Brooklyn dogs and their people, one block at a time.",
   },
 ]
@@ -424,18 +423,6 @@ export const instagramPosts: InstagramPost[] = [
     image: "/images/instagram/brick-wall-poodle.jpg",
     alt: "Andrea holding a curly poodle mix against a brick wall",
     href: "https://www.instagram.com/p/DbdYcJmxRvG/",
-  },
-]
-
-export const blogPosts: { title: string; href: string }[] = [
-  { title: "Why Do Dogs Bite?", href: "https://dreadogworld.wordpress.com/2010/12/13/why-do-dogs-bite/" },
-  {
-    title: "Why I Hate Shock Collars",
-    href: "https://dreadogworld.wordpress.com/2010/12/10/why-i-hate-shock-collars/",
-  },
-  {
-    title: "Does Your Dog Have Bad Breath?",
-    href: "https://dreadogworld.wordpress.com/2010/12/01/does-your-dog-have-bad-breath/",
   },
 ]
 

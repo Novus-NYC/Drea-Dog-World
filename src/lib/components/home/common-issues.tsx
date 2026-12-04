@@ -14,7 +14,7 @@ export default function CommonIssues() {
       <div className="mx-auto max-w-content px-gutter">
         <Eyebrow>Common issues</Eyebrow>
         <h2 id="issues-heading" className="text-heading">
-          What’s your dog’s <span className="accent">issue?</span>
+          What’s your dog’s issue?
         </h2>
         <p className="mt-3 max-w-prose text-steel">Pick one. {business.nickname} has a tip.</p>
 

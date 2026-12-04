@@ -173,6 +173,8 @@ export default function ContactForm() {
         </div>
 
         <div data-step="1" className={step === 1 ? "step-in block" : "hidden"}>
+          <p className="-mt-2 mb-5 text-small text-steel">Every question here is optional.</p>
+
           <fieldset className="mb-5">
             <legend className="mb-2 font-semibold">What type of training does your dog need?</legend>
             <Choices name="trainingType" type="radio" options={trainingTypes} />
@@ -191,8 +193,7 @@ export default function ContactForm() {
             <Choices name="dogAge" type="radio" options={dogAges} />
           </fieldset>
 
-          <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-line pt-5">
-            <span className="text-small text-steel">Every question here is optional.</span>
+          <div className="mt-6 flex justify-end border-t border-line pt-5">
             <button type="button" onClick={() => goTo(2)} className={`${buttonBase} ${buttonVariants.primary}`}>
               Next <span aria-hidden="true">→</span>
             </button>

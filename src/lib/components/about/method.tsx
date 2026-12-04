@@ -6,7 +6,7 @@ export default function Method() {
     <section aria-labelledby="method-heading" className="bg-band py-24 lg:py-[110px]">
       <div className="mx-auto max-w-content px-gutter">
         <h2 id="method-heading" className="text-heading">
-          The four <span className="accent">P’s.</span>
+          The four P’s.
         </h2>
 
         <ol data-reveal-stagger className="mt-10 grid gap-px overflow-hidden rounded-frame bg-[color-mix(in_srgb,var(--color-sheet)_16%,var(--color-deep))] text-sheet sm:grid-cols-2 lg:grid-cols-4">
@@ -60,7 +60,7 @@ export default function Method() {
 
         <div className="mt-12 flex flex-col items-start gap-4 border-t border-dashed border-[color-mix(in_srgb,var(--color-ink)_25%,transparent)] pt-7 sm:flex-row sm:items-center sm:justify-between">
           <p className="font-display text-xl font-semibold">
-            Not sure where your dog fits? <span className="accent">Tell Drea what’s going on.</span>
+            Not sure where your dog fits? Tell Drea what’s going on.
           </p>
           <ButtonLink href={primaryCta.href} className="shrink-0">
             Ask about your dog

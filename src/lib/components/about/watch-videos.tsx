@@ -8,7 +8,7 @@ export default function WatchVideos() {
       <div data-reveal className="mx-auto max-w-content px-gutter">
         <Eyebrow onDark>Watch</Eyebrow>
         <h2 id="watch-heading" className="text-heading">
-          Watch her <span className="accent text-blush">work.</span>
+          Watch her work.
         </h2>
 
         <WatchPlaylist videos={watchVideos} />

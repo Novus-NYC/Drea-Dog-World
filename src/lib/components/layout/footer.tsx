@@ -2,9 +2,12 @@ import Image from "next/image"
 import Link from "next/link"
 import BadgeLogo from "@/lib/components/ui/badge-logo"
 import { FacebookIcon, InstagramIcon, YelpIcon } from "@/lib/components/icons/social-icons"
-import { business, contact, mainNav, routes } from "@/lib/site-data"
+import { blogUrl, business, contact, mainNav, routes } from "@/lib/site-data"
 
 const linkClass = "inline-block py-1 no-underline hover:text-white hover:underline"
+
+// The old blog only lives in the footer now, since its posts are from 2010.
+const footerPages = [...mainNav, { label: "Blog archive", href: blogUrl, external: true }]
 
 const socialLinks = [
   { label: "Instagram", href: contact.instagram.href, Icon: InstagramIcon },
@@ -55,11 +58,12 @@ export default function Footer() {
           <div>
             <h2 className="mb-2 text-xl text-white">Pages</h2>
             <ul>
-              {mainNav.map((link) => (
+              {footerPages.map((link) => (
                 <li key={link.label}>
                   {link.external ? (
                     <a href={link.href} target="_blank" rel="noreferrer" className={linkClass}>
-                      {link.label}
+                      {link.label} <span aria-hidden="true">↗</span>
+                      <span className="sr-only">(opens in a new tab)</span>
                     </a>
                   ) : (
                     <Link href={link.href} className={linkClass}>

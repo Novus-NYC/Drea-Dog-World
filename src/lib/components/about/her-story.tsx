@@ -11,7 +11,7 @@ export default function HerStory() {
         <div>
           <Eyebrow>Her story</Eyebrow>
           <h2 id="her-story-heading" className="text-heading">
-            How she <span className="accent">got here.</span>
+            How she got here.
           </h2>
           <p className="mt-4 text-lead">
             {business.owner.split(" ")[0]}’s mission is to strengthen the partnership between people and dogs through

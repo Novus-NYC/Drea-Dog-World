@@ -16,7 +16,7 @@ export default function Reviews() {
           <div>
             <Eyebrow>Kind words</Eyebrow>
             <h2 id="reviews-heading" className="text-heading">
-              What clients <span className="accent">say.</span>
+              What clients say.
             </h2>
           </div>
           <ButtonLink href={routes.testimonials} variant="secondary">
