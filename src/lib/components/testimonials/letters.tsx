@@ -54,9 +54,10 @@ function Clipping({ letter, tilt, spansColumns, endsColumn }: ClippingProps) {
       {dog && (
         <figure
           className={
+            // The same photo frame used across the site: a hairline offset behind (and a cream inset line on the big one)
             featuredPhoto
-              ? "relative mb-6 aspect-square w-full max-w-[260px] overflow-hidden rounded-md md:row-span-5 md:mb-0"
-              : "relative float-right mb-3 ml-4 aspect-square w-24 overflow-hidden rounded-md shadow-soft sm:w-28"
+              ? "frame frame-inset mb-8 aspect-square w-[calc(100%-10px)] max-w-[250px] outline-sheet [--frame-x:10px] [--frame-y:10px] md:row-span-5 md:mb-0"
+              : "frame float-right mb-4 ml-4 mr-1.5 aspect-square w-24 outline-sheet [--frame-x:6px] [--frame-y:6px] sm:w-28"
           }
         >
           <Image src={dog.photo} alt={dog.alt} fill sizes={featuredPhoto ? "260px" : "112px"} className="object-cover" />
