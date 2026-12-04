@@ -12,8 +12,9 @@ export default function Method() {
         <ol data-reveal-stagger className="mt-10 grid gap-px overflow-hidden rounded-frame bg-[color-mix(in_srgb,var(--color-sheet)_16%,var(--color-deep))] text-sheet sm:grid-cols-2 lg:grid-cols-4">
           {fourPs.map((p) => (
             <li key={p.name} className="bg-deep px-7 py-8">
-              <h3 className="text-[1.75rem] text-sheet">
-                <span className="font-display text-[2.875rem] italic leading-none text-blush">{p.name[0]}</span>
+              {/* An oversized blush P starts each word. Blush, not terracotta: terracotta on this brown is too low in contrast. */}
+              <h3 className="text-[1.75rem] leading-none text-sheet">
+                <span className="font-display text-[4.25rem] italic leading-none text-blush">{p.name[0]}</span>
                 {p.name.slice(1)}
               </h3>
               <p className="mt-2 text-small text-[color-mix(in_srgb,var(--color-sheet)_85%,transparent)]">
