@@ -91,6 +91,20 @@ export const contact: {
   },
 }
 
+export type ContactMethod = {
+  label: string
+  value: string
+  href: string
+  external?: boolean
+  icon: "phone" | "mail" | "instagram"
+}
+
+export const contactMethods: ContactMethod[] = [
+  { label: "Call or text", value: contact.phone.display, href: contact.phone.href, icon: "phone" },
+  { label: "Email", value: contact.email.display, href: contact.email.href, icon: "mail" },
+  { label: "Instagram", value: contact.instagram.display, href: contact.instagram.href, external: true, icon: "instagram" },
+]
+
 // The live address. Update this when the final domain is connected (used for link previews and Google info).
 export const siteUrl = "https://drea-dog-world.vercel.app"
 

@@ -3,7 +3,7 @@ import Link from "next/link"
 import BadgeLogo from "@/lib/components/ui/badge-logo"
 import { FacebookIcon, InstagramIcon, YelpIcon } from "@/lib/components/icons/social-icons"
 import ButtonLink from "@/lib/components/ui/button-link"
-import { blogUrl, business, contact, mainNav, primaryCta, routes } from "@/lib/site-data"
+import { blogUrl, business, contact, contactMethods, mainNav, primaryCta, routes } from "@/lib/site-data"
 
 const linkClass = "inline-block py-1 no-underline hover:text-white hover:underline"
 
@@ -82,21 +82,18 @@ export default function Footer() {
           <div>
             <h2 className="mb-2 text-xl text-white">Reach her</h2>
             <ul>
-              <li>
-                <a href={contact.phone.href} className={linkClass}>
-                  {contact.phone.display}
-                </a>
-              </li>
-              <li>
-                <a href={contact.email.href} className={`${linkClass} break-all`}>
-                  {contact.email.display}
-                </a>
-              </li>
-              <li>
-                <a href={contact.instagram.href} target="_blank" rel="noreferrer" className={linkClass}>
-                  {contact.instagram.display}
-                </a>
-              </li>
+              {contactMethods.map((method) => (
+                <li key={method.label}>
+                  <a
+                    href={method.href}
+                    target={method.external ? "_blank" : undefined}
+                    rel={method.external ? "noreferrer" : undefined}
+                    className={`${linkClass} break-all`}
+                  >
+                    {method.value}
+                  </a>
+                </li>
+              ))}
             </ul>
             <ButtonLink href={primaryCta.href} className="mt-5">
               {primaryCta.label}

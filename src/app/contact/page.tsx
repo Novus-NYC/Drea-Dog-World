@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import ContactHero from "@/lib/components/contact/contact-hero"
-import GetInTouch from "@/lib/components/contact/get-in-touch"
 import WaysToWork from "@/lib/components/contact/ways-to-work"
+import ContactSection from "@/lib/components/ui/contact-section"
 import { business } from "@/lib/site-data"
 
 export const metadata: Metadata = {
@@ -13,7 +13,7 @@ export default function ContactPage() {
   return (
     <>
       <ContactHero />
-      <GetInTouch />
+      <ContactSection id="get-in-touch" eyebrow="Get in touch" torn withIcons />
       <WaysToWork />
     </>
   )
