@@ -1,12 +1,10 @@
-import OutletLogo from "@/lib/components/icons/outlet-logo"
 import CredentialBadge from "@/lib/components/ui/credential-badge"
 import { credentials, press, type PressMention } from "@/lib/site-data"
 
 function OutletColumn({ item }: { item: PressMention }) {
   const content = (
     <>
-      <OutletLogo item={item} size={26} />
-      <span className="font-display text-lg font-semibold leading-tight">{item.outlet}</span>
+      <span className="font-display text-xl font-semibold leading-tight">{item.outlet}</span>
       <span className="text-small text-steel">
         {item.note}
         {item.url && <span aria-hidden="true"> ↗</span>}
@@ -33,7 +31,7 @@ export default function PressCredentials() {
     <section id="press" aria-labelledby="press-heading" className="-mt-[22px] bg-sheet pb-24 pt-28 lg:pb-[110px] lg:pt-[132px]">
       <div className="mx-auto max-w-content px-gutter">
         <h2 id="press-heading" className="text-heading">
-          As seen <span className="accent">in.</span>
+          As seen in.
         </h2>
 
         <ul data-reveal-stagger className="mt-9 grid grid-cols-2 gap-px border-b border-t-2 border-b-line border-t-ink bg-line lg:grid-cols-5">

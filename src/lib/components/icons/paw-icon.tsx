@@ -2,8 +2,7 @@ type PawIconProps = {
   className?: string
 }
 
-// Drawn from Andrea's paw tattoo: four tilted toes and a big pad with a heart cut out of it.
-// The heart is a hole (evenodd fill), so it shows whatever is behind the icon.
+// Drawn from Andrea's paw tattoo. The heart is cut out with an evenodd fill, so the background shows through.
 export default function PawIcon({ className }: PawIconProps) {
   return (
     <svg viewBox="0 0 40 40" fill="currentColor" aria-hidden="true" className={className}>

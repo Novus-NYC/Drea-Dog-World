@@ -21,6 +21,13 @@
   /* Small accents */
   --color-blush: #f3c9a8;      /* warm text and focus rings on dark backgrounds */
 
+  /* Derived tones */
+  --color-rule: color-mix(in srgb, var(--color-ink) 25%, transparent);
+  --color-sheet-muted: color-mix(in srgb, var(--color-sheet) 85%, transparent);
+  --color-deep-divider: color-mix(in srgb, var(--color-sheet) 16%, var(--color-deep));
+  --color-ink-edge: #3d2e28;
+  --color-ink-label: #c9b8aa;
+
   /* Layout */
   --header-height: 64px;
 }
@@ -81,16 +88,17 @@
   }
 
   .hero-wash {
-    background: color-mix(in srgb, var(--color-paper) 86%, transparent);
+    background: color-mix(in srgb, var(--color-paper) 76%, transparent);
   }
 
   @media (min-width: 1024px) {
     .hero-wash {
       background: linear-gradient(
         90deg,
-        color-mix(in srgb, var(--color-paper) 88%, transparent) 0%,
-        color-mix(in srgb, var(--color-paper) 62%, transparent) 45%,
-        color-mix(in srgb, var(--color-paper) 10%, transparent) 100%
+        color-mix(in srgb, var(--color-paper) 84%, transparent) 0%,
+        color-mix(in srgb, var(--color-paper) 70%, transparent) 30%,
+        color-mix(in srgb, var(--color-paper) 30%, transparent) 50%,
+        transparent 68%
       );
     }
   }
@@ -120,9 +128,6 @@
     transform: translate(var(--frame-x, 10px), var(--frame-y, 10px));
   }
 
-  /* Frame add-ons, used on top of .frame */
-
-  /* Thin cream line just inside the photo edge */
   .frame-inset::after {
     content: "";
     position: absolute;
@@ -133,7 +138,6 @@
     pointer-events: none;
   }
 
-  /* Swaps the hairline offset for a brownstone brick pattern */
   .frame-brick::before {
     border: 0;
     opacity: 0.85;
@@ -146,12 +150,10 @@
     background-position: 0 0, 0 0, 16px 16px;
   }
 
-  /* Torn paper edge between sections */
   .torn-edges {
     clip-path: polygon(0 24px, 6% 6px, 14% 22px, 25% 4px, 38% 20px, 52% 5px, 66% 21px, 79% 4px, 90% 20px, 100% 6px, 100% calc(100% - 18px), 92% 100%, 80% calc(100% - 14px), 64% 100%, 48% calc(100% - 18px), 30% 100%, 14% calc(100% - 12px), 0 100%);
   }
 
-  /* Story highlights: a blush marker plus a wobbly pen underline that follows wrapped lines */
   .pen-mark {
     padding: 0 2px 5px;
     color: var(--color-ink);
@@ -166,13 +168,11 @@
     box-decoration-break: clone;
   }
 
-  /* The same tear on the top edge only */
   .torn-top {
     clip-path: polygon(0 24px, 6% 6px, 14% 22px, 25% 4px, 38% 20px, 52% 5px, 66% 21px, 79% 4px, 90% 20px, 100% 6px, 100% 100%, 0 100%);
   }
 
-  /* Footer skyline background: the page color by default. A page whose last section
-     has data-footer-sky="band" gets the band color, so that section runs behind the buildings. */
+  /* A page whose last section has data-footer-sky="band" continues that color behind the footer skyline */
   .footer-sky {
     background: var(--color-paper);
   }
@@ -181,7 +181,6 @@
     background: var(--color-band);
   }
 
-  /* Sideways-scrolling rows that still swipe but don't show a scrollbar (About photo strip on phones) */
   .no-scrollbar {
     scrollbar-width: none;
   }
@@ -190,7 +189,6 @@
     display: none;
   }
 
-  /* A few faint stars in the upper part of the night hero sky (Contact) */
   .night-stars::before {
     content: "";
     position: absolute;
@@ -211,60 +209,59 @@
       radial-gradient(1px 1px at 47% 80%, #fff, transparent);
   }
 
-  /* ---------- Scroll reveals (see ui/scroll-reveal.tsx) ----------
-     Uses the separate "translate" property so it never fights tilted or flipped elements. */
+  /* ---------- Scroll reveals (see ui/scroll-reveal.tsx) ----------*/
 
   .reveal-ready [data-reveal],
   .reveal-ready [data-reveal-stagger] > * {
     transition:
-      opacity 600ms ease-out,
-      translate 600ms cubic-bezier(0.2, 0.7, 0.3, 1);
+      opacity 350ms ease-out,
+      translate 350ms cubic-bezier(0.2, 0.7, 0.3, 1);
   }
 
   .reveal-ready [data-reveal-stagger] > :nth-child(2) {
-    transition-delay: 80ms;
+    transition-delay: 50ms;
   }
 
   .reveal-ready [data-reveal-stagger] > :nth-child(3) {
-    transition-delay: 160ms;
+    transition-delay: 100ms;
   }
 
   .reveal-ready [data-reveal-stagger] > :nth-child(4) {
-    transition-delay: 240ms;
+    transition-delay: 150ms;
   }
 
   .reveal-ready [data-reveal-stagger] > :nth-child(5) {
-    transition-delay: 320ms;
+    transition-delay: 200ms;
   }
 
   .reveal-ready [data-reveal-stagger] > :nth-child(6) {
-    transition-delay: 400ms;
+    transition-delay: 250ms;
   }
 
   .reveal-ready [data-reveal-stagger] > :nth-child(7) {
-    transition-delay: 480ms;
+    transition-delay: 300ms;
   }
 
   .reveal-ready [data-reveal-stagger] > :nth-child(8) {
-    transition-delay: 560ms;
+    transition-delay: 350ms;
   }
 
   @media (prefers-reduced-motion: no-preference) {
     .reveal-ready [data-reveal]:not(.is-revealed),
     .reveal-ready [data-reveal-stagger]:not(.is-revealed) > * {
       opacity: 0;
-      translate: 0 20px;
+      translate: 0 12px;
     }
   }
 
   /* ---------- Hero entrances (interior page heroes) ---------- */
 
-  .about-enter {
-    animation: about-enter 650ms cubic-bezier(0.2, 0.7, 0.3, 1) both;
+  .enter-rise {
+    animation: enter-rise 450ms cubic-bezier(0.2, 0.7, 0.3, 1) both;
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .about-enter {
+    .enter-rise {
       animation: none;
     }
   }
@@ -308,7 +305,6 @@
     animation: step-in 350ms ease-out both;
   }
 
-  /* On send: the letterpress logo stamps the card, then the card slides away */
   .letter-stamp {
     opacity: 0;
     transform: rotate(-12deg) scale(2.4);
@@ -334,7 +330,7 @@
 
 /* ---------- Animations ---------- */
 
-@keyframes about-enter {
+@keyframes enter-rise {
   from {
     opacity: 0;
     transform: translateY(18px) scale(0.97);

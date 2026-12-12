@@ -2,9 +2,13 @@ import Image from "next/image"
 import Link from "next/link"
 import BadgeLogo from "@/lib/components/ui/badge-logo"
 import { FacebookIcon, InstagramIcon, YelpIcon } from "@/lib/components/icons/social-icons"
-import { business, contact, mainNav, routes } from "@/lib/site-data"
+import ButtonLink from "@/lib/components/ui/button-link"
+import { blogUrl, business, contact, contactMethods, mainNav, primaryCta, routes } from "@/lib/site-data"
 
 const linkClass = "inline-block py-1 no-underline hover:text-white hover:underline"
+
+// The blog's posts are from 2010, so it is linked from the footer only.
+const footerPages = [...mainNav, { label: "Blog archive", href: blogUrl, external: true }]
 
 const socialLinks = [
   { label: "Instagram", href: contact.instagram.href, Icon: InstagramIcon },
@@ -35,6 +39,9 @@ export default function Footer() {
               {business.owner}, {business.ownerTitle.toLowerCase()}. Serving
               Brooklyn’s pups for over 30 years.
             </p>
+            <p className="mt-2 max-w-prose">
+              Based in {business.homeBase.neighborhood}. Sessions at your home or a nearby park.
+            </p>
             <ul className="mt-5 flex flex-wrap gap-2.5">
               {socialLinks.map(({ label, href, Icon }) => (
                 <li key={label}>
@@ -55,11 +62,12 @@ export default function Footer() {
           <div>
             <h2 className="mb-2 text-xl text-white">Pages</h2>
             <ul>
-              {mainNav.map((link) => (
+              {footerPages.map((link) => (
                 <li key={link.label}>
                   {link.external ? (
                     <a href={link.href} target="_blank" rel="noreferrer" className={linkClass}>
-                      {link.label}
+                      {link.label} <span aria-hidden="true">↗</span>
+                      <span className="sr-only">(opens in a new tab)</span>
                     </a>
                   ) : (
                     <Link href={link.href} className={linkClass}>
@@ -74,22 +82,22 @@ export default function Footer() {
           <div>
             <h2 className="mb-2 text-xl text-white">Reach her</h2>
             <ul>
-              <li>
-                <a href={contact.phone.href} className={linkClass}>
-                  {contact.phone.display}
-                </a>
-              </li>
-              <li>
-                <a href={contact.email.href} className={`${linkClass} break-all`}>
-                  {contact.email.display}
-                </a>
-              </li>
-              <li>
-                <a href={contact.instagram.href} target="_blank" rel="noreferrer" className={linkClass}>
-                  {contact.instagram.display}
-                </a>
-              </li>
+              {contactMethods.map((method) => (
+                <li key={method.label}>
+                  <a
+                    href={method.href}
+                    target={method.external ? "_blank" : undefined}
+                    rel={method.external ? "noreferrer" : undefined}
+                    className={`${linkClass} break-all`}
+                  >
+                    {method.value}
+                  </a>
+                </li>
+              ))}
             </ul>
+            <ButtonLink href={primaryCta.href} className="mt-5">
+              {primaryCta.label}
+            </ButtonLink>
           </div>
         </div>
 

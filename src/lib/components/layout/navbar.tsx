@@ -57,23 +57,32 @@ export default function Navbar() {
       <div className="relative mx-auto flex h-header max-w-content items-center justify-between px-gutter">
         <Link
           href={routes.home}
-          className="flex items-center gap-3 whitespace-nowrap font-display text-xl font-semibold no-underline sm:text-2xl"
+          className="flex items-center gap-2.5 whitespace-nowrap font-display text-lg font-semibold no-underline sm:gap-3 sm:text-2xl"
           onClick={() => handleNavClick(routes.home)}
         >
-          <BadgeLogo className="h-11 w-11 shrink-0" />
+          <BadgeLogo className="h-9 w-9 shrink-0 sm:h-11 sm:w-11" />
           {business.name}
         </Link>
 
+        <div className="flex items-center gap-2 lg:hidden">
+          <Link
+            href={primaryCta.href}
+            onClick={() => handleNavClick(primaryCta.href)}
+            className="inline-flex min-h-11 items-center rounded-full bg-red px-4 text-small font-semibold no-underline transition-colors hover:bg-red-deep"
+          >
+            Book
+          </Link>
         <button
           ref={menuButtonRef}
           type="button"
-          className="min-h-11 rounded-lg border-2 border-white/80 px-3 text-small font-semibold lg:hidden"
+          className="min-h-11 rounded-lg border-2 border-white/80 px-3 text-small font-semibold"
           aria-expanded={menuOpen}
           aria-controls="main-menu"
           onClick={() => setMenuOpen(!menuOpen)}
         >
           {menuOpen ? "Close" : "Menu"}
         </button>
+        </div>
 
         <nav
           id="main-menu"

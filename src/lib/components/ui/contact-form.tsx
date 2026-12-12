@@ -106,7 +106,6 @@ export default function ContactForm() {
     const subject = `Note from ${name || "the website"}`
     window.location.href = `${contact.email.href}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join("\n"))}`
 
-    // The logo stamps the card, then the card slides away before the thank-you appears.
     setStatus("sending")
     setTimeout(() => setStatus("sent"), prefersReducedMotion() ? 0 : 1700)
   }
@@ -151,7 +150,6 @@ export default function ContactForm() {
         aria-label={`Note to ${business.nickname}`}
         className="letter relative rounded-frame bg-sheet p-5 shadow-soft sm:p-8"
       >
-        {/* The letterpress logo that stamps the card when it is sent */}
         <span aria-hidden="true" className="letter-stamp absolute right-5 top-16 z-[2] w-28 sm:right-8 sm:w-32">
           <BadgeLogo className="w-full" />
         </span>
@@ -173,6 +171,8 @@ export default function ContactForm() {
         </div>
 
         <div data-step="1" className={step === 1 ? "step-in block" : "hidden"}>
+          <p className="-mt-2 mb-5 text-small text-steel">Every question here is optional.</p>
+
           <fieldset className="mb-5">
             <legend className="mb-2 font-semibold">What type of training does your dog need?</legend>
             <Choices name="trainingType" type="radio" options={trainingTypes} />
@@ -191,8 +191,7 @@ export default function ContactForm() {
             <Choices name="dogAge" type="radio" options={dogAges} />
           </fieldset>
 
-          <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-line pt-5">
-            <span className="text-small text-steel">Every question here is optional.</span>
+          <div className="mt-6 flex justify-end border-t border-line pt-5">
             <button type="button" onClick={() => goTo(2)} className={`${buttonBase} ${buttonVariants.primary}`}>
               Next <span aria-hidden="true">→</span>
             </button>

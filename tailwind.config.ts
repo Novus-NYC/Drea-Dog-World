@@ -19,6 +19,11 @@ const config: Config = {
         steel: "var(--color-steel)",
         line: "var(--color-line)",
         blush: "var(--color-blush)",
+        rule: "var(--color-rule)",
+        "sheet-muted": "var(--color-sheet-muted)",
+        "deep-divider": "var(--color-deep-divider)",
+        "ink-edge": "var(--color-ink-edge)",
+        "ink-label": "var(--color-ink-label)",
       },
       fontFamily: {
         sans: ["var(--font-work-sans)", "system-ui", "sans-serif"],

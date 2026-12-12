@@ -2,7 +2,7 @@ import Image from "next/image"
 import { buttonBase, buttonVariants } from "@/lib/components/ui/button-link"
 import Eyebrow from "@/lib/components/ui/eyebrow"
 import { FacebookIcon, InstagramIcon, YelpIcon } from "@/lib/components/icons/social-icons"
-import { blogPosts, blogUrl, contact, instagramPosts } from "@/lib/site-data"
+import { contact, instagramPosts } from "@/lib/site-data"
 
 const iconLinks = [
   { label: "Drea’s Dog World on Facebook", href: contact.facebook.href, Icon: FacebookIcon },
@@ -21,7 +21,7 @@ export default function Socials() {
           <div>
             <Eyebrow>On Instagram</Eyebrow>
             <h2 id="socials-heading" className="text-heading">
-              Life with Brooklyn’s <span className="accent">dogs.</span>
+              Life with Brooklyn’s dogs.
             </h2>
           </div>
 
@@ -79,32 +79,6 @@ export default function Socials() {
             </li>
           ))}
         </ul>
-
-        <div className="mt-8 flex flex-wrap items-baseline gap-x-6 gap-y-3 border-t border-[color-mix(in_srgb,var(--color-ink)_25%,transparent)] pt-5">
-          <p className="text-eyebrow font-semibold uppercase text-blue">From the blog archive</p>
-          <ul className="flex flex-wrap gap-x-7 gap-y-2">
-            {blogPosts.map((post) => (
-              <li key={post.href}>
-                <a
-                  href={post.href}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="font-display text-[1.0625rem] font-semibold no-underline hover:text-red"
-                >
-                  {post.title}
-                </a>
-              </li>
-            ))}
-          </ul>
-          <a
-            href={blogUrl}
-            target="_blank"
-            rel="noreferrer"
-            className="font-semibold text-blue underline-offset-4 hover:underline sm:ml-auto"
-          >
-            All posts <span aria-hidden="true">↗</span>
-          </a>
-        </div>
       </div>
     </section>
   )
